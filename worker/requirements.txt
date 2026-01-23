@@ -1,0 +1,10 @@
+awpy
+requests
+httpx
+redis
+sqlalchemy
+psycopg2-binary
+python-dotenv
+pandas
+numpy
+bullmq
