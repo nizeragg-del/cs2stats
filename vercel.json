@@ -1,0 +1,6 @@
+{
+  "framework": "nextjs",
+  "environments": {
+    "NODE_ENV": "production"
+  }
+}
